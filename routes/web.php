@@ -62,7 +62,7 @@ Route::middleware('auth')->group(function () {
 
     // TagsController
 
-    Route::resource('tags', TagsController::class)->except(['show'])->names([
+    Route::resource('tags', TagsController::class)->except(['show', 'create'])->names([
         'index' => 'tags',
     ]);
 
@@ -70,7 +70,7 @@ Route::middleware('auth')->group(function () {
 
     // ObserversController
 
-    Route::resource('observers', ObserversController::class)->except(['show'])->names([
+    Route::resource('observers', ObserversController::class)->except(['show', 'create'])->names([
         'index' => 'observers',
     ]);
 
@@ -96,9 +96,8 @@ Route::middleware('auth')->group(function () {
 
         // UsersController
 
-        Route::resource('users', UsersController::class)->except(['show'])->names([
+        Route::resource('users', UsersController::class)->except(['show', 'create'])->names([
             'index' => 'setup.users',
-            'create' => 'setup.users.create',
             'store' => 'setup.users.store',
             'edit' => 'setup.users.edit',
             'update' => 'setup.users.update',
