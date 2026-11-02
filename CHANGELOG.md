@@ -1,6 +1,6 @@
 # Release Notes
 
-## [Unreleased]
+## [1.0.1] - 2026-11-02
 
 ### Added
 
@@ -44,6 +44,8 @@
 - Search and filter controls take the full row on phones instead of keeping their desktop widths
 - The installation specific cookie names now also hold with a cached config, previously every installation
   fell back to the same name and logged the others out
+- Opening `/observers/create`, `/tags/create` or `/setup/users/create` directly no longer returns a server error,
+  the unused routes were removed since items are created through the "Add" dialog
 
 
 ## [1.0.0] - 2026-03-26
